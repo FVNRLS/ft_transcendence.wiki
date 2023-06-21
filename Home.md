@@ -41,3 +41,7 @@ Use this command to push the changes to the database:
 ```
 npx prisma db push
 ```
+
+8. **Access the web interface**
+Open a browser and go to `localhost:3000`.
+
